@@ -23,6 +23,15 @@ Quantro Finance shows how revenue, expenses and cash flow change from month to m
 
 [Open Quantro Finance](https://quantro-finance.onrender.com/) · The first visit may take a moment while Render starts the app.
 
+### [TSN Container Depot](https://depot-react-vite.vercel.app/) · Depot operations & billing platform
+
+TSN Container Depot ERP manages container gate-in/gate-out workflows, interactive yard slot allocation, damage survey & M&R estimation/work orders, progressive storage billing, and role-based access control. I built the ISO 6346 container check-digit and booking-eligibility validations, real-time TEU analytics charts, multi-step release workflows, and automated Flyway-backed REST APIs.
+
+**Built with** React, JavaScript, Redux Toolkit, Material UI, Tailwind CSS, Recharts, Java 17, Spring Boot 3 and PostgreSQL
+
+[Open Container Depot ](https://depot-react-vite.vercel.app/) .
+credential - admin / admin123
+
 ---
 
 Both projects have private source repositories. Please use sample data only when exploring the demos.
