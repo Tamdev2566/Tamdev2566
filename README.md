@@ -11,9 +11,9 @@ I build React applications for teams that handle bookings, invoices and payroll.
 NammaBill helps restaurant staff take orders, record credit payments and close the register at the end of the day. I built offline storage for the checkout flow and a sales dashboard for shop owners.
 
 **Built with** React, TypeScript, Vite, Recharts, Node.js, Express and SQLite
-owner pin : 1234
 
 [Open NammaBill](https://nammabill-pos-lime.vercel.app/)
+owner pin : 1234
 
 ### [Quantro Finance](https://quantro-finance.onrender.com/) · Accounting dashboard
 
