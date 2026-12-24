@@ -2,12 +2,11 @@
 
 **Frontend Developer · Chennai, India**
 
-[Portfolio]([YOUR_PORTFOLIO_URL](https://tamilselvan-fe-developer-portfolio.netlify.app/)) · [LinkedIn](https://www.linkedin.com/in/tamilselvan-r-79ba94245/)
+[Portfolio](https://tamilselvan-fe-developer-portfolio.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/tamilselvan-r-79ba94245/)
 
 I am a Frontend Developer with 3+ years of experience building scalable, responsive, and user-friendly web applications using React.js.
 
-My experience includes Shipping ERP, HRMS, CRM, Finance, and POS applications, with a strong focus on reusable components, state management, REST API integration, form validation, and performance optimization
-
+My experience includes Shipping ERP, HRMS, CRM, Finance, and POS applications, with a strong focus on reusable components, state management, REST API integration, form validation, and performance optimization.
 ## Featured projects
 
 ### [NammaBill](https://nammabill-pos-lime.vercel.app/) · Restaurant billing
