@@ -1,8 +1,12 @@
 # Hi, I'm Tamilselvan R
 
-**Frontend Developer · Chennai, India** · [LinkedIn](https://www.linkedin.com/in/tamilselvan-r-79ba94245/)
+**Frontend Developer · Chennai, India**
 
-I build React applications for teams that handle bookings, invoices and payroll. Over the past 3+ years, I've worked on shipping ERP software, a customer portal and an HR management system. I enjoy turning complicated forms into reusable components and making dashboards load faster.
+[Portfolio]([YOUR_PORTFOLIO_URL](https://tamilselvan-fe-developer-portfolio.netlify.app/)) · [LinkedIn](https://www.linkedin.com/in/tamilselvan-r-79ba94245/)
+
+I am a Frontend Developer with 3+ years of experience building scalable, responsive, and user-friendly web applications using React.js.
+
+My experience includes Shipping ERP, HRMS, CRM, Finance, and POS applications, with a strong focus on reusable components, state management, REST API integration, form validation, and performance optimization
 
 ## Featured projects
 
