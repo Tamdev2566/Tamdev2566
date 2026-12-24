@@ -15,14 +15,22 @@ I enjoy building products, solving complex problems, and continuously expanding 
 
 ## Featured projects
 
-### [NammaBill](https://nammabill-pos-lime.vercel.app/) · Restaurant billing
+### [HRMS](https://enterprises-hrms.vercel.app/) · Human resource & payroll management platform
 
-NammaBill helps restaurant staff take orders, record credit payments and close the register at the end of the day. I built offline storage for the checkout flow and a sales dashboard for shop owners.
+HRMS is a multi-tenant enterprise platform designed to streamline employee management, attendance tracking, leave management, payroll processing, and HR operations. I built role-based access control, automated payroll calculations, attendance and leave workflows, employee self-service portals, advanced reporting, Excel exports, and secure tenant-specific data management.
 
-**Built with** React, TypeScript, Vite, Recharts, Node.js, Express and SQLite
+**Built with** React, JavaScript, Redux Toolkit, Tailwind CSS, Node.js and PostgreSQL.
 
-[Open NammaBill](https://nammabill-pos-lime.vercel.app/)
-owner pin : 1234
+[Open HRMS](https://enterprises-hrms.vercel.app/) · credential -`admin@demo.example` / Canopy123!
+
+### [CRM](https://stratos-crm.onrender.com/) · Customer relationship & sales management platform
+
+CRM is a multi-tenant enterprise platform designed to manage customer relationships, lead tracking, sales pipelines, invoicing, and customer support operations. I built interactive Kanban pipelines, lead conversion workflows, customer management, sales analytics dashboards, support ticket management, role-based access control, and a centralized super admin portal with secure tenant isolation.
+
+**Built with** React, JavaScript, Redux Toolkit, Tailwind CSS, Node.js, Prisma, PostgreSQL and Redis.
+
+[Open CRM]([YOUR_LINK](https://stratos-crm.onrender.com/)) · credential - admin / Demo@12345
+ The first visit may take a moment while Render starts the app.
 
 ### [Quantro Finance](https://quantro-finance.onrender.com/) · Accounting dashboard
 
@@ -41,23 +49,15 @@ TSN Container Depot ERP manages container gate-in/gate-out workflows, interactiv
 [Open Container Depot ](https://depot-react-vite.vercel.app/) .
 credential - admin / admin123
 
+### [NammaBill](https://nammabill-pos-lime.vercel.app/) · Restaurant billing
+
+NammaBill helps restaurant staff take orders, record credit payments and close the register at the end of the day. I built offline storage for the checkout flow and a sales dashboard for shop owners.
+
+**Built with** React, TypeScript, Vite, Recharts, Node.js, Express and SQLite
+
+[Open NammaBill](https://nammabill-pos-lime.vercel.app/)
+owner pin : 1234
+
 ---
-
-### [HRMS](https://enterprises-hrms.vercel.app/) · Human resource & payroll management platform
-
-HRMS is a multi-tenant enterprise platform designed to streamline employee management, attendance tracking, leave management, payroll processing, and HR operations. I built role-based access control, automated payroll calculations, attendance and leave workflows, employee self-service portals, advanced reporting, Excel exports, and secure tenant-specific data management.
-
-**Built with** React, JavaScript, Redux Toolkit, Tailwind CSS, Node.js and PostgreSQL.
-
-[Open HRMS](https://enterprises-hrms.vercel.app/) · credential -`admin@demo.example` / Canopy123!
-
-### [CRM](https://stratos-crm.onrender.com/) · Customer relationship & sales management platform
-
-CRM is a multi-tenant enterprise platform designed to manage customer relationships, lead tracking, sales pipelines, invoicing, and customer support operations. I built interactive Kanban pipelines, lead conversion workflows, customer management, sales analytics dashboards, support ticket management, role-based access control, and a centralized super admin portal with secure tenant isolation.
-
-**Built with** React, JavaScript, Redux Toolkit, Tailwind CSS, Node.js, Prisma, PostgreSQL and Redis.
-
-[Open CRM]([YOUR_LINK](https://stratos-crm.onrender.com/)) · credential - admin / Demo@12345
- The first visit may take a moment while Render starts the app.
 
 ALL projects have private source repositories. Please use sample data only when exploring the demos.
