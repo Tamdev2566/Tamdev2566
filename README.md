@@ -43,7 +43,7 @@ HRMS is a multi-tenant enterprise platform designed to streamline employee manag
 
 **Built with** React, JavaScript, Redux Toolkit, Tailwind CSS, Node.js and PostgreSQL.
 
-[Open HRMS]https://enterprises-hrms.vercel.app/ · credential - admin@demo.example/ Canopy123!
+[Open HRMS](https://enterprises-hrms.vercel.app/) · credential - admin@demo.example/ Canopy123!
 
 ### [CRM](https://stratos-crm.onrender.com/) · Customer relationship & sales management platform
 
