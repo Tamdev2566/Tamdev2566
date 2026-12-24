@@ -4,9 +4,15 @@
 
 [Portfolio](https://tamilselvan-fe-developer-portfolio.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/tamilselvan-r-79ba94245/)
 
-I am a Frontend Developer with 3+ years of experience building scalable, responsive, and user-friendly web applications using React.js.
+I am a Frontend Developer with 3+ years of professional experience building scalable, responsive, and user-friendly enterprise applications using React.js.
 
-My experience includes Shipping ERP, HRMS, CRM, Finance, and POS applications, with a strong focus on reusable components, state management, REST API integration, form validation, and performance optimization.
+Beyond my professional role, I independently design, develop, and deploy full-stack applications, exploring backend development, database architecture, API development, authentication, and multi-tenant systems.
+
+All the featured projects below are my personal projects, built to demonstrate my ability to transform real-world business requirements into complete, end-to-end software solutions.
+
+I enjoy building products, solving complex problems, and continuously expanding my expertise beyond frontend development.
+<sub><i>Officially a Frontend Developer, unofficially a Full-Stack Developer.</i></sub>
+
 ## Featured projects
 
 ### [NammaBill](https://nammabill-pos-lime.vercel.app/) · Restaurant billing
