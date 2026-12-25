@@ -11,6 +11,7 @@ Beyond my professional role, I independently design, develop, and deploy full-st
 All the featured projects below are my personal projects, built to demonstrate my ability to transform real-world business requirements into complete, end-to-end software solutions.
 
 I enjoy building products, solving complex problems, and continuously expanding my expertise beyond frontend development.
+<br>
 <sub><i>Officially a Frontend Developer, unofficially a Full-Stack Developer.</i></sub>
 
 ## Featured projects
